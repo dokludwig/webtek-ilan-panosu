@@ -126,3 +126,22 @@ footer {
   border-radius: 6px;
   padding: 1rem;
 }
+
+.kart h3 {
+  margin: 0 0 0.5rem;
+  color: var(--ana);
+}
+
+.kart p {
+  margin: 0.25rem 0;
+}
+
+/* #durum iletisinin görünümü, app.js'in verdiği data-durum değerine göre */
+#durum[data-durum="yukleniyor"] {
+  color: #666;
+}
+
+#durum[data-durum="hata"] {
+  color: crimson;
+  font-weight: 600;
+}
