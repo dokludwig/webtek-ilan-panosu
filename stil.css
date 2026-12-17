@@ -109,3 +109,20 @@ footer {
   padding: 1rem;
   border-top: 1px solid var(--kenar);
 }
+
+/* İlan ızgarası: her kart en az 18rem; sığdığı kadar sütun açılır */
+#ilanlar {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+  gap: 1rem;
+}
+
+.kart {
+  background: white;
+  border: 1px solid var(--kenar);
+  border-top: 4px solid var(--ana);
+  border-radius: 6px;
+  padding: 1rem;
+}
