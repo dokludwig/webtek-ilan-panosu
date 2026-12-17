@@ -1,0 +1,111 @@
+:root {
+  --ton: 302; /* benim tonum */
+  --ana: hsl(var(--ton) 60% 35%);
+  --ana-acik: hsl(var(--ton) 60% 95%);
+  --metin: #222;
+  --arka-plan: #fafafa;
+  --kenar: #ddd;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  color: var(--metin);
+  background: var(--arka-plan);
+}
+
+/* Başlıklar ve bağlantılar ana rengi kullanır */
+h1, h2 {
+  color: var(--ana);
+}
+
+a {
+  color: var(--ana);
+}
+
+/* Üst bölüm */
+header {
+  background: var(--ana-acik);
+  border-bottom: 4px solid var(--ana);
+  padding: 1rem;
+}
+
+header h1 {
+  margin: 0;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  margin: 0.5rem 0 0;
+  padding: 0;
+}
+
+/* Sayfanın orta alanı */
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+/* Form */
+form p {
+  margin: 0 0 1rem;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+}
+
+input,
+select {
+  width: 100%;
+  max-width: 30rem;
+  padding: 0.5rem;
+  font: inherit;
+  border: 1px solid var(--kenar);
+  border-radius: 4px;
+  background: white;
+}
+
+/* Onay kutusu ve yanındaki etiket aynı satırda dursun */
+input[type="checkbox"] {
+  width: auto;
+}
+
+input[type="checkbox"] + label {
+  display: inline;
+  font-weight: normal;
+}
+
+button {
+  background: var(--ana);
+  color: white;
+  border: 0;
+  border-radius: 4px;
+  padding: 0.6rem 1.2rem;
+  font: inherit;
+  cursor: pointer;
+}
+
+button:hover {
+  filter: brightness(1.2);
+}
+
+#basvuru-ileti {
+  color: var(--ana);
+  font-weight: 600;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  border-top: 1px solid var(--kenar);
+}
