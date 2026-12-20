@@ -157,3 +157,22 @@ footer {
   flex: 1 1 14rem;
   margin: 0;
 }
+
+/* Başlık ve "Başvuracaklarım" sayacı aynı satırda */
+.baslik-satiri {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+}
+
+#liste-sayisi {
+  margin: 0;
+  font-weight: 600;
+  color: var(--ana);
+}
+
+.basvur {
+  margin-top: 0.75rem;
+}
