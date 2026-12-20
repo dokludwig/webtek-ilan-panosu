@@ -145,3 +145,15 @@ footer {
   color: crimson;
   font-weight: 600;
 }
+
+/* Süzgeç ve arama kutusu yan yana; dar ekranda alt alta */
+.denetimler {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.denetimler p {
+  flex: 1 1 14rem;
+  margin: 0;
+}
