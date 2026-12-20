@@ -24,3 +24,4 @@ Bu ödevde Claude adlı yapay zekâ asistanını kullandım:
 - Hatalı kodları incelemede ve düzeltmede yardımcı olarak kullandım.
 - Git ve GitHub Pages kurulumunda karşılaştığım sorunları (örneğin Pages'te eski sayfanın görünmesi, tarayıcı önbelleği) Claude'a danıştım ve sorunu çözebildim.
 - "Deneyin" kutularındaki denemeleri kendim yaptım; DevTools'ta gördüğüm ekranları Claude ile birlikte yorumlamasını yaptık.
+- Belli bölümlerde kodları yazmada yardımcı araç olarak kullandım.
